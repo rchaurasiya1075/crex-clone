@@ -1,27 +1,9 @@
-# Crex Clone - Live Cricket Scores
+# Crex Clone
 
-Crex.com inspired website for live cricket match updates, schedules, and scores.
+Live cricket scores (live, upcoming, finished) on GitHub Pages.
 
-## Features (Planned)
-- Live matches with real-time scores
-- Upcoming matches
-- Recent / Finished matches
-- Match details & basic scorecard
-- Clean mobile-friendly UI (Crex-like)
+Open: https://rchaurasiya1075.github.io/crex-clone/
 
-## Tech Stack
-- Next.js 15 (App Router)
-- Tailwind CSS
-- Free / public cricket data sources (will integrate)
+Scores come from the public ESPN cricket scoreboard in the browser. No database and no Google Drive needed. Ball-by-ball scorecards are not in that free feed — team scores, status, series and venue are.
 
-## Setup
-```bash
-npm install
-npm run dev
-```
-
-## Deploy
-Easy deploy on Vercel (free).
-
----
-Created for @rchaurasiya1075
+`index.html` is what GitHub Pages serves. The Next.js app in `app/` is still the local mock UI.
