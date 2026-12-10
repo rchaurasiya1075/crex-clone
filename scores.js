@@ -263,6 +263,7 @@ async function load() {
     if (!res.ok) throw new Error("Feed " + res.status);
     matches = normalize(await res.json());
     stamp.textContent = "Updated " + new Date().toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit" });
+    if (openId && document.getElementById("cardbox")) return;
     renderSeries();
     renderTabs();
     if (openId) {
@@ -271,7 +272,7 @@ async function load() {
       else showList();
     } else renderList();
   } catch (err) {
-    listEl.innerHTML = "<p class=\"empty\">" + esc(err.message || "Scores load nahi hue") + "</p>";
+    if (!openId) listEl.innerHTML = "<p class=\"empty\">" + esc(err.message || "Scores load nahi hue") + "</p>";
   }
 }
 
